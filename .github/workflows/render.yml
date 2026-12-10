@@ -61,6 +61,12 @@ jobs:
         # dengan ModuleNotFoundError: No module named 'numpy' padahal render lite sudah 1665/1665.
         run: python3 -m pip install --quiet numpy Pillow opencv-python-headless
 
+      - name: "Install ffmpeg"
+        # sheet.py dan qa_render.py memanggil ffmpeg/ffprobe via subprocess.
+        # Run 48486364208: Contact sheet gagal FileNotFoundError: 'ffmpeg'
+        # padahal render lite 1665/1665 sudah selesai; MP4 selamat karena upload if: always().
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
       - name: "Contact sheet"
         run: python3 src/engine/tools/sheet.py out/07_kangkung_hilang/v1_lite_full.mp4 out/07_kangkung_hilang/v1_lite_sheets || python3 src/engine/tools/sheet.py out/07_kangkung_hilang/v1_full_full.mp4 out/07_kangkung_hilang/v1_full_sheets
 

@@ -24,9 +24,10 @@ ratus. Besoknya Sari menyiapkan satu ikat kangkung gratis untuk Dita dan ibunya.
 - `factory.py build` — **OK**
 - `factory.py check` (gates logika + framing) — **PASS, hard=0, waived=0, warnings=0**
 - Stills DRAFT 540p ditinjau lokal (lihat `code/out/` — tidak ikut di-push)
-- **Voice: BELUM ADA.** Timeline masih perkiraan (2,4 kata/dtk). Render penuh
-  (audio −14 LUFS + caption sinkron kata) butuh `factory/episodes/07_kangkung_hilang/voice.wav`
-  + `words.json` dari L. Sampai voice datang, render GH menghasilkan video tanpa narasi.
+- **Voice: ADA (v11).** Varian D — perempuan hangat, `avocado_v2:qvd_04170`, speed 101,
+  55,50 dtk, −14,01 LUFS / TP −1,50 / LRA 1,70. Timeline nyata dari Whisper small
+  (112 kata, `words.json` disejajarkan ke naskah). `factory/episodes/07_kangkung_hilang/voice.wav`
+  + `words.json` sudah di repo; render GH kini dengan narasi.
 
 ## Render di GitHub Actions (satu-satunya jalur render)
 

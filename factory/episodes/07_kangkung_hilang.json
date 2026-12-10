@@ -1,0 +1,709 @@
+{
+ "claims": [],
+ "fiction": true,
+ "hd": {
+  "strict": true
+ },
+ "id": "07_kangkung_hilang",
+ "lang": "id",
+ "look": "mixed",
+ "output": {
+  "fps": 30,
+  "height": 1920,
+  "width": 1080
+ },
+ "profile": "id-viral",
+ "props": {
+  "kangkung": {
+   "at": [
+    -8,
+    1.05,
+    3.2
+   ],
+   "r": 0.55
+  },
+  "koin": {
+   "at": [
+    -6.6,
+    0.9,
+    5.0
+   ],
+   "r": 0.25
+  },
+  "pita": {
+   "at": [
+    -6.7,
+    1.25,
+    3.2
+   ],
+   "r": 0.3
+  }
+ },
+ "shots": [
+  {
+   "beat": "hook",
+   "cam": [
+    {
+     "az": 0,
+     "el": 6,
+     "fov": 46,
+     "push": 1.05,
+     "size": "FS",
+     "sub": [
+      "sari",
+      "pelanggan",
+      "rudi"
+     ]
+    },
+    {
+     "at": "word:hilang",
+     "az": 15,
+     "dur": 0.7,
+     "el": 3,
+     "fov": 32,
+     "lead": 0.3,
+     "move": "arc",
+     "size": "CU",
+     "sub": "sari"
+    }
+   ],
+   "name": "hook",
+   "people": [
+    {
+     "act": "point",
+     "at": "pasar.2.s",
+     "expr": "worried",
+     "gaze": "cam",
+     "who": "sari"
+    },
+    {
+     "act": "idle",
+     "at": "pasar.2.C",
+     "expr": "neutral",
+     "who": "pelanggan",
+     "dx": 1.4
+    },
+    {
+     "act": "idle",
+     "at": "pasar.aisle.A",
+     "expr": "tired",
+     "who": "rudi"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "+0.2",
+     "src": "whoosh",
+     "vol": 0.5
+    }
+   ],
+   "text": "Setiap pagi, satu ikat kangkung di lapak ini hilang tanpa *bekas*."
+  },
+  {
+   "beat": "keanehan",
+   "cam": [
+    {
+     "az": -15,
+     "el": 3,
+     "fov": 36,
+     "push": 1.04,
+     "size": "MCU",
+     "sub": "sari"
+    },
+    {
+     "at": "word:sebelas",
+     "az": 0,
+     "dur": 0.6,
+     "ecu": true,
+     "el": 38,
+     "fov": 30,
+     "lead": 0.3,
+     "move": "arc",
+     "size": "ECU",
+     "sub": "prop:kangkung"
+    }
+   ],
+   "name": "hitung",
+   "overlays": [
+    {
+     "at": "word:dua",
+     "dur": 1.7,
+     "kind": "counter",
+     "pos": "mid",
+     "text": "12 IKAT"
+    },
+    {
+     "at": "word:sebelas",
+     "dur": 1.8,
+     "kind": "counter",
+     "pos": "mid",
+     "text": "11 IKAT"
+    }
+   ],
+   "people": [
+    {
+     "acts": [
+      [
+       0,
+       "idle",
+       "worried"
+      ],
+      [
+       40,
+       "point",
+       "worried"
+      ]
+     ],
+     "at": "pasar.2.s",
+     "who": "sari"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "word:dua",
+     "src": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "word:sebelas",
+     "src": "pop",
+     "vol": 0.45
+    }
+   ],
+   "text": "Sari menghitung *dua belas ikat* semalam, paginya tinggal *sebelas*."
+  },
+  {
+   "beat": "keanehan",
+   "cam": [
+    {
+     "az": 0,
+     "el": 5,
+     "fov": 40,
+     "size": "MS",
+     "sub": "sari"
+    }
+   ],
+   "name": "rapi",
+   "people": [
+    {
+     "act": "think",
+     "at": "pasar.2.s",
+     "expr": "worried",
+     "who": "sari"
+    },
+    {
+     "act": "idle",
+     "at": "pasar.2.C",
+     "expr": "neutral",
+     "who": "pelanggan",
+     "dx": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ],
+   "text": "Uangnya utuh, lapaknya rapi, tidak ada yang rusak atau *berantakan*."
+  },
+  {
+   "beat": "saksi",
+   "cam": [
+    {
+     "az": 0,
+     "el": 7,
+     "fov": 56,
+     "push": 0.82,
+     "size": "FS",
+     "sub": [
+      "yuni",
+      "sari"
+     ]
+    },
+    {
+     "at": "word:bayangan",
+     "az": -10,
+     "dur": 0.7,
+     "el": 3,
+     "fov": 32,
+     "lead": 0.3,
+     "move": "arc",
+     "size": "CU",
+     "sub": "yuni"
+    }
+   ],
+   "name": "saksi",
+   "people": [
+    {
+     "act": "talk",
+     "at": "pasar.1.s",
+     "expr": "surprised",
+     "talk": true,
+     "who": "yuni",
+     "dx": 2.2
+    },
+    {
+     "act": "idle",
+     "at": "pasar.2.s",
+     "expr": "worried",
+     "who": "sari",
+     "dx": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "whoosh",
+     "vol": 0.5
+    },
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    }
+   ],
+   "text": "Yuni, penjual tempe di sebelah, melihat bayangan kecil berlari *pagi-pagi*."
+  },
+  {
+   "beat": "penyelidikan",
+   "cam": [
+    {
+     "az": 15,
+     "el": 3,
+     "fov": 36,
+     "push": 1.05,
+     "size": "MCU",
+     "sub": "sari"
+    },
+    {
+     "at": "word:pita",
+     "az": 0,
+     "dur": 0.6,
+     "ecu": true,
+     "el": 30,
+     "fov": 30,
+     "lead": 0.3,
+     "move": "arc",
+     "size": "ECU",
+     "sub": "prop:pita"
+    }
+   ],
+   "name": "jebakan",
+   "people": [
+    {
+     "acts": [
+      [
+       0,
+       "talk",
+       "smirk"
+      ],
+      [
+       50,
+       "point",
+       "smirk"
+      ]
+     ],
+     "at": "pasar.2.s",
+     "talk": true,
+     "who": "sari"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "word:pita",
+     "src": "pop",
+     "vol": 0.45
+    }
+   ],
+   "text": "Sari memasang jebakan: ia menandai satu ikat dengan pita kuning, lalu pulang pura-pura tidak *peduli*."
+  },
+  {
+   "beat": "petunjuk",
+   "cam": [
+    {
+     "az": -10,
+     "el": 5,
+     "fov": 42,
+     "size": "MS",
+     "sub": [
+      "sari",
+      "pelanggan"
+     ]
+    },
+    {
+     "at": "word:bercecer",
+     "az": 0,
+     "dur": 0.6,
+     "ecu": true,
+     "el": 38,
+     "fov": 30,
+     "lead": 0.3,
+     "move": "arc",
+     "size": "ECU",
+     "sub": "prop:kangkung"
+    }
+   ],
+   "name": "pagi",
+   "people": [
+    {
+     "act": "think",
+     "at": "pasar.2.s",
+     "expr": "worried",
+     "who": "sari"
+    },
+    {
+     "act": "point",
+     "at": "pasar.2.C",
+     "expr": "surprised",
+     "who": "pelanggan",
+     "dx": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "word:bercecer",
+     "src": "whoosh",
+     "vol": 0.5
+    }
+   ],
+   "text": "Paginya, pita kuning itu hilang, dan daun kangkung bercecer ke arah *gang*."
+  },
+  {
+   "beat": "petunjuk",
+   "cam": [
+    {
+     "az": -15,
+     "el": 5,
+     "fov": 42,
+     "push": 1.02,
+     "size": "MS",
+     "sub": "sari"
+    },
+    {
+     "at": "word:koin",
+     "az": 0,
+     "dur": 0.6,
+     "ecu": true,
+     "el": 32,
+     "fov": 26,
+     "lead": 0.3,
+     "move": "arc",
+     "size": "ECU",
+     "sub": "prop:koin"
+    }
+   ],
+   "name": "koin",
+   "overlays": [
+    {
+     "at": "word:lima",
+     "dur": 1.8,
+     "kind": "counter",
+     "pos": "mid",
+     "text": "Rp500"
+    }
+   ],
+   "people": [
+    {
+     "acts": [
+      [
+       0,
+       "think",
+       "worried"
+      ],
+      [
+       50,
+       "eureka",
+       "surprised"
+      ]
+     ],
+     "at": "pasar.2.s",
+     "who": "sari",
+     "dx": -1.0
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "word:lima",
+     "src": "pop",
+     "vol": 0.45
+    },
+    {
+     "at": "word:koin",
+     "src": "ding",
+     "vol": 0.4
+    }
+   ],
+   "text": "Di bawah tikar lapak, Sari menemukan koin *lima ratus* yang tertumpuk."
+  },
+  {
+   "beat": "jawaban",
+   "cam": [
+    {
+     "az": -15,
+     "el": 3,
+     "fov": 36,
+     "push": 0.93,
+     "size": "MCU",
+     "sub": "dita"
+    },
+    {
+     "at": "word:ibu",
+     "az": 10,
+     "dur": 0.7,
+     "el": 5,
+     "fov": 42,
+     "lead": 0.3,
+     "move": "arc",
+     "size": "MS",
+     "sub": [
+      "dita",
+      "sari"
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "a": 1.2,
+     "at": "word:ternyata",
+     "kind": "kick",
+     "z": 0.08
+    }
+   ],
+   "name": "jawab",
+   "people": [
+    {
+     "acts": [
+      [
+       0,
+       "slump",
+       "sad"
+      ],
+      [
+       60,
+       "present",
+       "happy"
+      ]
+     ],
+     "at": "pasar.2.C",
+     "who": "dita",
+     "dx": 1.4
+    },
+    {
+     "acts": [
+      [
+       0,
+       "idle",
+       "surprised"
+      ],
+      [
+       50,
+       "present",
+       "happy"
+      ]
+     ],
+     "at": "pasar.2.s",
+     "who": "sari"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "word:ternyata",
+     "src": "hit",
+     "vol": 0.45
+    },
+    {
+     "at": "word:lima",
+     "src": "pop",
+     "vol": 0.45
+    }
+   ],
+   "text": "Ternyata Dita, anak tetangga, mengambilnya untuk ibu yang sakit, dan menitipkan koin *lima ratus*.",
+   "transition": "flash"
+  },
+  {
+   "beat": "penutup",
+   "cam": [
+    {
+     "az": 0,
+     "el": 5,
+     "fov": 42,
+     "size": "MS",
+     "sub": [
+      "sari",
+      "dita"
+     ]
+    },
+    {
+     "at": "word:gratis",
+     "az": 15,
+     "dur": 0.7,
+     "el": 3,
+     "fov": 32,
+     "lead": 0.3,
+     "move": "arc",
+     "size": "CU",
+     "sub": "sari"
+    }
+   ],
+   "name": "hadiah",
+   "people": [
+    {
+     "acts": [
+      [
+       0,
+       "present",
+       "happy"
+      ],
+      [
+       50,
+       "wink",
+       "happy"
+      ]
+     ],
+     "at": "pasar.2.s",
+     "gaze": "cam",
+     "who": "sari"
+    },
+    {
+     "act": "cheer",
+     "at": "pasar.2.C",
+     "expr": "happy",
+     "who": "dita",
+     "dx": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "word:gratis",
+     "src": "ding",
+     "vol": 0.45
+    }
+   ],
+   "text": "Besoknya, Sari menyiapkan satu ikat kangkung gratis untuk Dita dan *ibunya*.",
+   "tod": "golden"
+  },
+  {
+   "beat": "penutup",
+   "cam": [
+    {
+     "az": 0,
+     "el": 6,
+     "fov": 46,
+     "push": 1.03,
+     "size": "FS",
+     "sub": [
+      "sari",
+      "dita",
+      "pelanggan",
+      "rudi"
+     ]
+    }
+   ],
+   "name": "kembali",
+   "people": [
+    {
+     "act": "cheer",
+     "at": "pasar.2.s",
+     "expr": "happy",
+     "gaze": "cam",
+     "who": "sari"
+    },
+    {
+     "act": "wave",
+     "at": "pasar.2.C",
+     "expr": "happy",
+     "who": "dita",
+     "dx": 1.4
+    },
+    {
+     "act": "idle",
+     "at": "pasar.2.R",
+     "expr": "happy",
+     "who": "pelanggan",
+     "dx": 1.4
+    },
+    {
+     "act": "cheer",
+     "at": "pasar.2.L",
+     "expr": "happy",
+     "who": "rudi",
+     "dx": -0.5
+    }
+   ],
+   "sfx": [
+    {
+     "at": "+0",
+     "src": "tick",
+     "vol": 0.35
+    },
+    {
+     "at": "word:lagi",
+     "src": "ding",
+     "vol": 0.45
+    }
+   ],
+   "text": "Sejak itu, lapak Sari tidak pernah kehilangan kangkung *lagi*.",
+   "tod": "golden"
+  }
+ ],
+ "style": "misteri",
+ "theme": "pasar",
+ "title": "Satu ikat kangkung yang hilang setiap pagi",
+ "world": {
+  "stalls": [
+   {
+    "awn": [
+     "#c98a2e",
+     "#fbf3e0"
+    ],
+    "goods": "bumbu",
+    "name": "TEMPE BU YUNI"
+   },
+   {
+    "awn": [
+     "#2f7a3a",
+     "#bfe3f5"
+    ],
+    "goods": "sayur",
+    "name": "SAYUR SEGAR SARI"
+   }
+  ]
+ }
+}

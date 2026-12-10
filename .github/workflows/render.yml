@@ -1,0 +1,68 @@
+name: "Render 07_kangkung_hilang"
+
+# Render Full HD 1080x1920 (HD_STRICT, tanpa DOF/blur) via GitHub Actions.
+# HANYA jalan bila di-trigger manual (workflow_dispatch). Jangan tambah trigger push.
+on:
+  workflow_dispatch:
+    inputs:
+      look:
+        description: "Light tier"
+        required: true
+        default: "lite"
+        type: choice
+        options:
+          - lite
+          - full
+          - both
+
+jobs:
+  render:
+    name: "Render video 1080x1920"
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      VIDEO: 07_kangkung_hilang
+    steps:
+      - name: "Checkout"
+        uses: actions/checkout@v4
+
+      - name: "Setup Node.js 24"
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: "Install dependencies"
+        run: npm ci --no-audit --no-fund
+
+      - name: "Ensure Remotion browser"
+        run: npx remotion browser ensure
+
+      - name: "Run hard gates (must pass before render)"
+        run: python3 factory/factory.py check 07_kangkung_hilang
+
+      - name: "Render lite (1080x1920)"
+        if: inputs.look == 'lite' || inputs.look == 'both'
+        env:
+          REMOTION_LOOK: lite
+        run: npx remotion render src/index.ts Video out/07_kangkung_hilang/v1_lite_full.mp4 --codec h264 --crf 16 --pixel-format yuv420p --concurrency=2
+
+      - name: "Render full (1080x1920)"
+        if: inputs.look == 'full' || inputs.look == 'both'
+        env:
+          REMOTION_LOOK: full
+        run: npx remotion render src/index.ts Video out/07_kangkung_hilang/v1_full_full.mp4 --codec h264 --crf 16 --pixel-format yuv420p --concurrency=2
+
+      - name: "Contact sheet"
+        run: python3 src/engine/tools/sheet.py out/07_kangkung_hilang/v1_lite_full.mp4 out/07_kangkung_hilang/v1_lite_sheets || python3 src/engine/tools/sheet.py out/07_kangkung_hilang/v1_full_full.mp4 out/07_kangkung_hilang/v1_full_sheets
+
+      - name: "Quality gate (non-blocking until voice arrives)"
+        continue-on-error: true
+        run: python3 src/engine/tools/qa_render.py out/07_kangkung_hilang/v1_lite_full.mp4 --json out/07_kangkung_hilang/v1_lite_qa.json --look mixed || python3 src/engine/tools/qa_render.py out/07_kangkung_hilang/v1_full_full.mp4 --json out/07_kangkung_hilang/v1_full_qa.json --look mixed
+
+      - name: "Upload MP4 artifact"
+        uses: actions/upload-artifact@v4
+        with:
+          name: 07-kangkung-hilang-v1
+          path: out/07_kangkung_hilang/
+          retention-days: 30

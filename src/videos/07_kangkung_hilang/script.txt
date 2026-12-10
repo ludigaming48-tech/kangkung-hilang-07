@@ -1,0 +1,10 @@
+[hook] Setiap pagi, satu ikat kangkung di lapak ini hilang tanpa bekas.
+[hitung] Sari menghitung dua belas ikat semalam, paginya tinggal sebelas.
+[rapi] Uangnya utuh, lapaknya rapi, tidak ada yang rusak atau berantakan.
+[saksi] Yuni, penjual tempe di sebelah, melihat bayangan kecil berlari pagi-pagi.
+[jebakan] Sari memasang jebakan: ia menandai satu ikat dengan pita kuning, lalu pulang pura-pura tidak peduli.
+[pagi] Paginya, pita kuning itu hilang, dan daun kangkung bercecer ke arah gang.
+[koin] Di bawah tikar lapak, Sari menemukan koin lima ratus yang tertumpuk.
+[jawab] Ternyata Dita, anak tetangga, mengambilnya untuk ibu yang sakit, dan menitipkan koin lima ratus.
+[hadiah] Besoknya, Sari menyiapkan satu ikat kangkung gratis untuk Dita dan ibunya.
+[kembali] Sejak itu, lapak Sari tidak pernah kehilangan kangkung lagi.

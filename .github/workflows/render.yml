@@ -55,6 +55,12 @@ jobs:
           REMOTION_LOOK: full
         run: npx remotion render src/index.ts Video out/07_kangkung_hilang/v1_full_full.mp4 --codec h264 --crf 16 --pixel-format yuv420p --concurrency=2
 
+      - name: "Install Python tools deps"
+        # sheet.py butuh numpy+Pillow, qa_render.py (via analyze_deep.py) butuh numpy+cv2.
+        # Runner ubuntu-latest tidak menyediakannya; run 48468758112 gagal di Contact sheet
+        # dengan ModuleNotFoundError: No module named 'numpy' padahal render lite sudah 1665/1665.
+        run: python3 -m pip install --quiet numpy Pillow opencv-python-headless
+
       - name: "Contact sheet"
         run: python3 src/engine/tools/sheet.py out/07_kangkung_hilang/v1_lite_full.mp4 out/07_kangkung_hilang/v1_lite_sheets || python3 src/engine/tools/sheet.py out/07_kangkung_hilang/v1_full_full.mp4 out/07_kangkung_hilang/v1_full_sheets
 
@@ -63,6 +69,8 @@ jobs:
         run: python3 src/engine/tools/qa_render.py out/07_kangkung_hilang/v1_lite_full.mp4 --json out/07_kangkung_hilang/v1_lite_qa.json --look mixed || python3 src/engine/tools/qa_render.py out/07_kangkung_hilang/v1_full_full.mp4 --json out/07_kangkung_hilang/v1_full_qa.json --look mixed
 
       - name: "Upload MP4 artifact"
+        # Selalu upload walau contact sheet / QA gagal, supaya render 2 jam tidak hilang.
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: 07-kangkung-hilang-v1

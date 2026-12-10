@@ -19,15 +19,15 @@ export function stage(f: number): Stage {
   const s = shotAt(f), lf = s.lf, P: PersonP[] = [], K: CarP[] = [], Mt: MeterP[] = [], PU: PumpP[] = [], CA: CanP[] = [], DO: DocP[] = [];
   switch (s.name) {
     case 'hook': {
-      P.push({who: 'sari', p: [-8, 0, 2.3], act: 'point', expr: 'worried', gaze: 'cam'});
+      P.push({who: 'sari', p: [-9.4, 0, 4.4], act: 'point', expr: 'worried', gaze: 'cam'});
       P.push({who: 'pelanggan', p: [-6.6, 0, 4.4], act: 'idle', expr: 'neutral'});
       P.push({who: 'rudi', p: [-4, 0, 6.4], act: 'idle', expr: 'tired'});
       break; }
     case 'hitung': {
-      P.push({who: 'sari', p: [-8, 0, 2.3], ...seq(lf, [[0, 'idle', 'worried'], [40, 'point', 'worried']])});
+      P.push({who: 'sari', p: [-9.4, 0, 4.4], ...seq(lf, [[0, 'idle', 'worried'], [40, 'point', 'worried']])});
       break; }
     case 'rapi': {
-      P.push({who: 'sari', p: [-8, 0, 2.3], act: 'think', expr: 'worried'});
+      P.push({who: 'sari', p: [-9.4, 0, 4.4], act: 'think', expr: 'worried'});
       P.push({who: 'pelanggan', p: [-6.6, 0, 4.4], act: 'idle', expr: 'neutral'});
       break; }
     case 'saksi': {
@@ -35,21 +35,21 @@ export function stage(f: number): Stage {
       P.push({who: 'sari', p: [-7, 0, 2.3], act: 'idle', expr: 'worried'});
       break; }
     case 'jebakan': {
-      P.push({who: 'sari', p: [-8, 0, 2.3], ...seq(lf, [[0, 'talk', 'smirk'], [50, 'point', 'smirk']]), talk: true});
+      P.push({who: 'sari', p: [-9.4, 0, 4.4], ...seq(lf, [[0, 'talk', 'smirk'], [50, 'point', 'smirk']]), talk: true});
       break; }
     case 'pagi': {
-      P.push({who: 'sari', p: [-8, 0, 2.3], act: 'think', expr: 'worried'});
+      P.push({who: 'sari', p: [-9.4, 0, 4.4], act: 'think', expr: 'worried'});
       P.push({who: 'pelanggan', p: [-6.6, 0, 4.4], act: 'point', expr: 'surprised'});
       break; }
     case 'koin': {
-      P.push({who: 'sari', p: [-9, 0, 2.3], ...seq(lf, [[0, 'think', 'worried'], [50, 'eureka', 'surprised']])});
+      P.push({who: 'sari', p: [-9.4, 0, 4.4], ...seq(lf, [[0, 'think', 'worried'], [50, 'eureka', 'surprised']])});
       break; }
     case 'jawab': {
       P.push({who: 'dita', p: [-6.6, 0, 4.4], ...seq(lf, [[0, 'slump', 'sad'], [60, 'present', 'happy']])});
-      P.push({who: 'sari', p: [-8, 0, 2.3], ...seq(lf, [[0, 'idle', 'surprised'], [50, 'present', 'happy']])});
+      P.push({who: 'sari', p: [-9.4, 0, 4.4], ...seq(lf, [[0, 'idle', 'surprised'], [50, 'present', 'happy']])});
       break; }
     case 'hadiah': {
-      P.push({who: 'sari', p: [-8, 0, 2.3], ...seq(lf, [[0, 'present', 'happy'], [50, 'wink', 'happy']]), gaze: 'cam'});
+      P.push({who: 'sari', p: [-9.4, 0, 4.4], ...seq(lf, [[0, 'present', 'happy'], [50, 'wink', 'happy']]), gaze: 'cam'});
       P.push({who: 'dita', p: [-6.6, 0, 4.4], act: 'cheer', expr: 'happy'});
       break; }
     case 'kembali': {

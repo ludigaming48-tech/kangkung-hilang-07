@@ -2,7 +2,7 @@
 import {K, type Take, type Kick, type Whip, type Flash, type Props, type Overlay} from '../../engine/camera/takes_api';
 import {T} from '../../engine/core/clock';
 import {SHOT_REAL as R} from './timeline';
-export const PROPS: Props = {kangkung: [[-8, 1.05, 3.2], 0.55], koin: [[-6.6, 0.9, 5], 0.25], pita: [[-6.7, 1.25, 3.2], 0.3]};
+export const PROPS: Props = {kangkung: [[-8, 1.05, 3.2], 0.32], koin: [[-6.6, 0.9, 5], 0.18], pita: [[-6.7, 1.25, 3.2], 0.2]};
 export const TAKES: Take[] = [
   {name: 'hook', why: "hook", keys: [K(R.hook, ['sari', 'pelanggan', 'rudi'], 'FS', 0, 6, 46, {push: 1.05}), K(T('hook', 'hilang'), 'sari', 'CU', 15, 3, 32, {move: 'arc', lead: 0.3, dur: 0.7})]},
   {name: 'hitung', why: "hitung", keys: [K(R.hitung, 'sari', 'MCU', -15, 3, 36, {push: 1.04}), K(T('hitung', 'sebelas'), 'prop:kangkung', 'ECU', 0, 38, 30, {ecu: true, move: 'arc', lead: 0.3, dur: 0.6})]},
@@ -10,7 +10,7 @@ export const TAKES: Take[] = [
   {name: 'saksi', why: "saksi", keys: [K(R.saksi, ['yuni', 'sari'], 'FS', 0, 7, 56, {push: 0.82}), K(T('saksi', 'bayangan'), 'yuni', 'CU', -10, 3, 32, {move: 'arc', lead: 0.3, dur: 0.7})]},
   {name: 'jebakan', why: "jebakan", keys: [K(R.jebakan, 'sari', 'MCU', 15, 3, 36, {push: 1.05}), K(T('jebakan', 'pita'), 'prop:pita', 'ECU', 0, 30, 30, {ecu: true, move: 'arc', lead: 0.3, dur: 0.6})]},
   {name: 'pagi', why: "pagi", keys: [K(R.pagi, ['sari', 'pelanggan'], 'MS', -10, 5, 42, {}), K(T('pagi', 'bercecer'), 'prop:kangkung', 'ECU', 0, 38, 30, {ecu: true, move: 'arc', lead: 0.3, dur: 0.6})]},
-  {name: 'koin', why: "koin", keys: [K(R.koin, 'sari', 'MS', -15, 5, 42, {push: 1.02}), K(T('koin', 'koin'), 'prop:koin', 'ECU', 0, 32, 26, {ecu: true, move: 'arc', lead: 0.3, dur: 0.6})]},
+  {name: 'koin', why: "koin", keys: [K(R.koin, 'sari', 'MS', -15, 5, 42, {push: 1.02}), K(T('koin', 'koin'), 'sari', 'CU', -15, 3, 32, {move: 'arc', lead: 0.3, dur: 0.7})]},
   {name: 'jawab', why: "jawab", keys: [K(R.jawab, 'dita', 'MCU', -15, 3, 36, {push: 0.93}), K(T('jawab', 'ibu'), ['dita', 'sari'], 'MS', 10, 5, 42, {move: 'arc', lead: 0.3, dur: 0.7})]},
   {name: 'hadiah', why: "hadiah", keys: [K(R.hadiah, ['sari', 'dita'], 'MS', 0, 5, 42, {}), K(T('hadiah', 'gratis'), 'sari', 'CU', 15, 3, 32, {move: 'arc', lead: 0.3, dur: 0.7})]},
   {name: 'kembali', why: "kembali", keys: [K(R.kembali, ['sari', 'dita', 'pelanggan', 'rudi'], 'FS', 0, 6, 46, {push: 1.03})]},
@@ -20,7 +20,8 @@ export const WHIPS: Whip[] = [];
 export const FLASHES: Flash[] = [{t: R.jawab, a: 0.7}];
 export const OVERLAYS: Overlay[] = [{t: T('hitung', 'dua'), dur: 1.7, kind: 'counter', text: "12 IKAT", pos: "mid"},
   {t: T('hitung', 'sebelas'), dur: 1.8, kind: 'counter', text: "11 IKAT", pos: "mid"},
-  {t: T('koin', 'lima'), dur: 1.8, kind: 'counter', text: "Rp500", pos: "mid"}];
+  {t: T('jebakan', 'pita'), dur: 1.8, kind: 'callout', text: "PITA KUNING"},
+  {t: T('koin', 'lima'), dur: 1.8, kind: 'counter', text: "Rp500", pos: "low"}];
 /** sound effects (files under public/): t = real seconds */
 export const SFX: {t: number; src: string; vol?: number}[] = [{t: R.hook + 0, src: "sfx/tick.wav", vol: 0.35},
   {t: R.hook + 0.2, src: "sfx/whoosh.wav", vol: 0.5},

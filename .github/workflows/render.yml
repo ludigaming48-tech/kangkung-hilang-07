@@ -59,7 +59,9 @@ jobs:
         # sheet.py butuh numpy+Pillow, qa_render.py (via analyze_deep.py) butuh numpy+cv2.
         # Runner ubuntu-latest tidak menyediakannya; run 48468758112 gagal di Contact sheet
         # dengan ModuleNotFoundError: No module named 'numpy' padahal render lite sudah 1665/1665.
-        run: python3 -m pip install --quiet numpy Pillow opencv-python-headless
+        run: python3 -m pip install --quiet numpy Pillow opencv-python-headless scikit-learn
+        # scikit-learn: qa_render.py (via analyze_deep.py:108 KMeans) butuh sklearn.
+        # Run full 48501747569: QA crash ModuleNotFoundError sklearn, jadi QA tidak pernah jalan.
 
       - name: "Install ffmpeg"
         # sheet.py dan qa_render.py memanggil ffmpeg/ffprobe via subprocess.

@@ -19,7 +19,9 @@ jobs:
   render:
     name: "Render video 1080x1920"
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    # Run lama 48452877513 mati di batas 120 mnt saat render lite sudah 1458/1650
+    # frame (~88%, sisa ~15 mnt). Lite butuh ~2j15m total, jadi batas dinaikkan.
+    timeout-minutes: 300
     env:
       VIDEO: 07_kangkung_hilang
     steps:
